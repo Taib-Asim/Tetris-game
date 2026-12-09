@@ -23,7 +23,7 @@ const int Start_C=3;
 const int Start_Level=1;
 const int Start_Delay=30;
 const int Speed_change=5;
-const int Min_Delay=5;
+const int Min_Delay=15;
 const int Lines_per_level=10;
 const int Line_points[5]={0,100,300,500,800};  
 
@@ -211,7 +211,7 @@ void updateGame(sf::RenderWindow& window)
             else if (menu_choice == 1)  //selected continue
             {
                 selectSound.play();
-                if (game_state == Playing)
+                
                     themeMusic.stop();
                 loadgame();
             }
